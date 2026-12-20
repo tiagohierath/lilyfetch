@@ -1,0 +1,15 @@
+[package]
+name = "lilyfetch"
+version = "0.1.0"
+edition = "2021"
+description = "A thin TUI day dashboard built on existing open-source CLI tools"
+license = "MIT"
+
+[[bin]]
+name = "lfat"
+path = "src/main.rs"
+
+[dependencies]
+crossterm = "0.28"
+ratatui = "0.29"
+
